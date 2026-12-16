@@ -108,7 +108,7 @@ jobs:
         working-directory: flutter/engine/src
         run: |
           ./flutter/tools/gn --ios --runtime-mode debug --simulator --unoptimized \
-            --no-lto --simulator-cpu arm64 --no-rbe --no-goma --ccache \
+            --no-lto --simulator-cpu arm64 --no-rbe --ccache \
             --target-dir "$VARIANT"
 
       - name: ninja
